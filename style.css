@@ -147,7 +147,7 @@ main .page1 .hero .lft-hero .input-container .types h3:nth-child(1) {
 main .page1 .hero .lft-hero .input-container .input-bx {
   width: 100%;
   display: flex;
-  background: #F8F8FC;
+  background: #f8f8fc;
   padding: 0 1rem;
   border-radius: 4rem;
   gap: 1rem;
@@ -156,12 +156,12 @@ main .page1 .hero .lft-hero .input-container .input-bx {
 }
 main .page1 .hero .lft-hero .input-container .input-bx input {
   width: 100%;
-  background: #F8F8FC;
+  background: #f8f8fc;
   padding: 2rem 1rem 2rem 1rem;
   border: none;
 }
 main .page1 .hero .lft-hero .input-container .input-bx i {
-  background: #EC5F95;
+  background: #ec5f95;
   padding: 1rem;
   font-size: 2rem;
   border-radius: 50%;
@@ -201,4 +201,208 @@ main .page1 .hero .rgt-hero .video-container {
 }
 main .page1 .hero .rgt-hero .video-container video {
   width: 40vw;
+}
+main .page2 {
+  width: 100vw;
+  padding: 1rem 3rem;
+  margin: auto;
+  overflow: hidden;
+}
+main .page2 nav {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 1vw 2vw;
+  position: relative;
+}
+main .page2 nav .btn-container {
+  padding: 1vw 2vw;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+main .page2 nav .btn-container .btn-left button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  border-radius: 1rem;
+  border: 1px solid rgb(75, 74, 74);
+}
+main .page2 nav .btn-container .btn-right button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  border-radius: 2rem;
+  border: 1px solid rgb(75, 74, 74);
+}
+main .page2 nav .nav-links {
+  position: absolute;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+main .page2 nav .nav-links .seperater {
+  width: 100%;
+  margin: 0.5rem 0;
+  height: 0.1rem;
+  background: #ccc;
+  display: none;
+}
+main .page2 nav .nav-links .links {
+  padding: 1vw 2vw;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 3rem;
+  font-size: 1.3rem;
+  overflow-x: auto;
+}
+main .page2 nav .nav-links .links::-webkit-scrollbar {
+  width: 0;
+}
+main .page2 nav .nav-links .links h4 {
+  flex-shrink: 0;
+}
+main .page2 nav .nav-links .links h4:hover {
+  color: #999;
+  cursor: pointer;
+}
+main .page2 .card-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+main .page2 .card-container .card {
+  min-width: 20rem;
+  width: 30vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+  gap: 2rem;
+}
+main .page2 .card-container .card .card-img {
+  width: 100%;
+  border-radius: 2rem;
+  overflow: hidden;
+  position: relative;
+  background: red;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .page2 .card-container .card .card-img img {
+  width: 100%;
+  height: 100%;
+  background: #000;
+}
+main .page2 .card-container .card .card-img .img-text {
+  width: 100%;
+  position: absolute;
+  padding: 1rem;
+  bottom: 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  transition: all 0.5s ease;
+  opacity: 0;
+}
+main .page2 .card-container .card .card-img .img-text h3 {
+  font-size: 1.8rem;
+  color: white;
+}
+main .page2 .card-container .card .card-img .img-text .icon-container {
+  display: flex;
+  gap: 1rem;
+}
+main .page2 .card-container .card .card-img .img-text .icon-container .like {
+  padding: 1rem;
+  background: white;
+  border-radius: 50%;
+}
+main .page2 .card-container .card .card-img .img-text .icon-container .like i {
+  font-size: 2rem;
+}
+main .page2 .card-container .card .card-img .img-text .icon-container .save {
+  padding: 1rem;
+  background: white;
+  border-radius: 50%;
+}
+main .page2 .card-container .card .card-img .img-text .icon-container .save i {
+  font-size: 2rem;
+}
+main .page2 .card-container .card .card-img:hover .img-text {
+  opacity: 1;
+}
+main .page2 .card-container .card .card-text {
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.5rem;
+}
+main .page2 .card-container .card .card-text .left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+main .page2 .card-container .card .card-text .left .profile-pic {
+  width: 3rem;
+  height: 3rem;
+  overflow: hidden;
+  border-radius: 50%;
+}
+main .page2 .card-container .card .card-text .left .profile-pic img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main .page2 .card-container .card .card-text .left .role {
+  padding: 0 0.3rem;
+  color: white;
+  background: gray;
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+main .page2 .card-container .card .card-text .left .role:hover {
+  background: black;
+  cursor: pointer;
+}
+main .page2 .card-container .card .card-text .right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 1.5rem;
+}
+main .page2 .card-container .card .card-text .right .like,
+main .page2 .card-container .card .card-text .right .views {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+@media (max-width: 960px) {
+  main .page2 nav .nav-links {
+    position: relative;
+  }
+  main .page2 nav .nav-links .links {
+    width: 100%;
+  }
+  main .page2 nav .nav-links .seperater {
+    display: block;
+  }
 }/*# sourceMappingURL=style.css.map */

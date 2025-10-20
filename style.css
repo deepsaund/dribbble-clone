@@ -185,7 +185,7 @@ main .page1 .hero .lft-hero .input-container .types h3:nth-child(1) {
 main .page1 .hero .lft-hero .input-container .input-bx {
   width: 100%;
   display: flex;
-  background: #F8F8FC;
+  background: #f8f8fc;
   padding: 0 1rem;
   border-radius: 4rem;
   gap: 1rem;
@@ -194,12 +194,12 @@ main .page1 .hero .lft-hero .input-container .input-bx {
 }
 main .page1 .hero .lft-hero .input-container .input-bx input {
   width: 100%;
-  background: #F8F8FC;
+  background: #f8f8fc;
   padding: 2rem 1rem 2rem 1rem;
   border: none;
 }
 main .page1 .hero .lft-hero .input-container .input-bx i {
-  background: #EC5F95;
+  background: #ec5f95;
   padding: 1rem;
   font-size: 2rem;
   border-radius: 50%;

@@ -1,11 +1,11 @@
 @font-face {
-    font-family: mona-sans;
-    src: url(mona-sans.woff2);
+  font-family: mona-sans;
+  src: url(mona-sans.woff2);
 }
 
 @font-face {
-    font-family: wfv-regular;
-    src: url(WFVisualSans-Regular.woff2);
+  font-family: wfv-regular;
+  src: url(WFVisualSans-Regular.woff2);
 }
 
 @keyframes border-animation {
@@ -70,32 +70,32 @@
 }
 
 * {
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-    font-family: 'wfv-regular';
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "wfv-regular";
 }
 
 html,
 body {
-    width: 100%;
-    height: 100%;
+  width: 100%;
+  height: 100%;
 }
 
 html {
-    font-size: 10px; // 1rem = 10px
+  font-size: 10px; // 1rem = 10px
 }
 
-@mixin flex-center($justify) {
-    display: flex;
-    align-items: center;
-    justify-content: $justify;
+@mixin flex-center($justify: center) {
+  display: flex;
+  align-items: center;
+  justify-content: $justify;
 }
 
 main {
-    width: 100%;
-    padding: 0 2rem;
-    // background: #373737;
+  width: 100%;
+  padding: 0 2rem;
+  // background: #373737;
 
     .page1 {
         width: 100%;
@@ -104,43 +104,40 @@ main {
         gap: 2rem;
         // background-color: #8989f8;
 
-        nav {
-            width: 100%;
-            padding: 1rem 3rem;
+    nav {
+      width: 100%;
+      padding: 1rem 3rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      // background: #52aabc;
+
+      .nav-left {
+        // background: #3333cc;
+        @include flex-center(start);
+        gap: 5rem;
+
+        .lft-item1 {
+          img {
+            width: 10rem;
+          }
+        }
+
+        .lft-item2 {
+          @include flex-center(center);
+          gap: 4rem;
+
+          a {
+            color: #000000;
+            text-decoration: none;
+            font-weight: 600;
             display: flex;
-            align-items: center;
-            justify-content: space-between;
-            // background: #52aabc;
+            font-size: 1.4rem;
 
-            .nav-left {
-                // background: #3333cc;
-                @include flex-center(start);
-                gap: 5rem;
-
-                .lft-item1 {
-
-                    img {
-
-                        width: 10rem;
-
-                    }
-                }
-
-                .lft-item2 {
-                    @include flex-center(center);
-                    gap: 4rem;
-
-                    a {
-                        color: #000000;
-                        text-decoration: none;
-                        font-weight: 600;
-                        display: flex;
-                        font-size: 1.4rem;
-
-                        span {
-                            display: flex;
-                            align-items: center;
-                            justify-content: center;
+            span  {
+              display: flex;
+              align-items: center;
+              justify-content: center;
 
                             i {
 
@@ -153,141 +150,127 @@ main {
                 }
             }
 
-            .nav-right {
-                display: flex;
-                align-items: center;
-                padding: 0rem 0 1rem 0;
+      .nav-right {
+        display: flex;
+        align-items: center;
+        padding: 0rem 0 1rem 0;
 
-                // background: #8a78cd;
-                .right-item {
-                    display: flex;
-                    align-items: center;
-                    justify-content: center;
-                    gap: 2rem;
+        // background: #8a78cd;
+        .right-item {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 2rem;
 
-                    a {
-                        color: #000000;
-                        text-decoration: none;
-                        font-weight: 700;
-                        font-size: 1.4rem;
-                    }
+          a {
+            color: #000000;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.4rem;
+          }
 
-                    button {
-                        font-size: 1.4rem;
-                        background: #000;
-                        padding: 1.4rem 3rem;
-                        border: none;
-                        border-radius: 3rem;
-                        color: white;
-                        @include flex-center(center);
-                    }
+          button {
+            font-size: 1.4rem;
+            background: #000;
+            padding: 1.4rem 3rem;
+            border: none;
+            border-radius: 3rem;
+            color: white;
+            @include flex-center(center);
+          }
+        }
+      }
+    }
 
-                }
+    .hero {
+      padding: 0rem 3rem;
+      // background: red;
+      @include flex-center(space-between);
 
+      .lft-hero {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        gap: 4rem;
+        padding: 0 3rem;
+        // position: relative;
+        // background-color: #EC5F95;
 
-            }
+        .tagline {
+          h1 {
+            font-family: "mona-sans";
+            font-size: 5.3rem;
+            line-height: 7rem;
+          }
 
-
+          p {
+            font-size: 1.6rem;
+            line-height: 1.7rem;
+          }
         }
 
-        .hero {
-            padding: 0rem 3rem;
-            // background: red;
-            @include flex-center(space-between);
+        .input-container {
+          display: flex;
+          flex-direction: column;
+          // background: #f6b9b9;
+          gap: 2rem;
 
+          .types {
+            // background: #00000065;
+            display: flex;
 
-            .lft-hero {
-                width: 50%;
-                display: flex;
-                flex-direction: column;
-                gap: 4rem;
-                padding: 0 3rem;
-                // position: relative;
-                // background-color: #EC5F95;
+            gap: 1rem;
+            align-items: center;
 
-                .tagline {
+            h3 {
+              font-size: 1.4rem;
+              padding: 1rem 3rem;
+              border-radius: 3rem;
+              display: flex;
+              align-items: center;
+              font-weight: 500;
+              gap: 0.5rem;
 
-                    h1 {
-                        font-family: 'mona-sans';
-                        font-size: 5.3rem;
-                        line-height: 7rem;
-                    }
-
-                    p {
-                        font-size: 1.6rem;
-                        line-height: 1.7rem;
-                    }
-
-
+              span {
+                i {
+                  font-weight: normal;
+                  font-size: 2.4rem;
                 }
+              }
 
-                .input-container {
-                    display: flex;
-                    flex-direction: column;
-                    // background: #f6b9b9;
-                    gap: 2rem;
+              &:nth-child(1) {
+                color: white;
+                background: #232323;
+              }
+            }
+          }
 
-                    .types {
-                        // background: #00000065;
-                        display: flex;
+          .input-bx {
+            width: 100%;
+            display: flex;
+            background: #f8f8fc;
+            padding: 0 1rem;
+            border-radius: 4rem;
+            gap: 1rem;
+            align-items: center;
+            overflow: hidden;
 
-                        gap: 1rem;
-                        align-items: center;
+            input {
+              width: 100%;
+              // border-radius: 2rem;
+              background: #f8f8fc;
+              padding: 2rem 1rem 2rem 1rem;
 
-                        h3 {
-                            font-size: 1.4rem;
-                            padding: 1rem 3rem;
-                            border-radius: 3rem;
-                            display: flex;
-                            align-items: center;
-                            font-weight: 500;
-                            gap: .5rem;
+              border: none;
+            }
 
-                            span {
-                                i {
-                                    font-weight: normal;
-                                    font-size: 2.4rem;
-                                }
-                            }
-
-                            &:nth-child(1) {
-                                color: white;
-                                background: #232323;
-                            }
-
-                        }
-                    }
-
-                    .input-bx {
-                        width: 100%;
-                        display: flex;
-                        background: #F8F8FC;
-                        padding: 0 1rem;
-                        border-radius: 4rem;
-                        gap: 1rem;
-                        align-items: center;
-                        overflow: hidden;
-
-                        input {
-                            width: 100%;
-                            // border-radius: 2rem;
-                            background: #F8F8FC;
-                            padding: 2rem 1rem 2rem 1rem;
-
-                            border: none;
-
-                        }
-
-                        i {
-
-                            background: #EC5F95;
-                            padding: 1rem;
-                            font-size: 2rem;
-                            border-radius: 50%;
-
-                        }
-
-                    }
+            i {
+              background: #ec5f95;
+              padding: 1rem;
+              font-size: 2rem;
+              border-radius: 50%;
+            }
+          }
 
                     .filters {
                         width: 100%;
@@ -324,8 +307,8 @@ main {
                 }
             }
 
-            .rgt-hero {
-                padding: 0 4rem;
+      .rgt-hero {
+        padding: 0 4rem;
 
                 .video-container {
                     width: fit-content;

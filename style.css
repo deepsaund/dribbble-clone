@@ -217,10 +217,15 @@ main .page1 .hero .lft-hero .input-container .filters .links {
   display: flex;
   align-items: center;
   gap: 1rem;
+  overflow-x: scroll;
+}
+main .page1 .hero .lft-hero .input-container .filters .links::-webkit-scrollbar {
+  display: none;
 }
 main .page1 .hero .lft-hero .input-container .filters .links a {
   color: #000;
   padding: 0.6rem 1.4rem;
+  flex-shrink: 0;
   border-radius: 2rem;
   border: 0.1rem solid rgba(45, 45, 45, 0.111);
   text-decoration: none;
@@ -251,6 +256,7 @@ main .page1 .matched-now {
   border-radius: 1.5rem;
 }
 main .page1 .matched-now .bg {
+  flex-shrink: 0;
   color: #000;
   border-radius: 3rem;
   padding: 0.46rem;

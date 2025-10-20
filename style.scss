@@ -373,5 +373,247 @@ main {
         }
 
     }
+    .page2 {
+    width: 100%;
 
+    @include flex-center();
+    flex-direction: column;
+    // overflow: hidden;
+    gap: 2rem;
+
+    nav {
+      width: 100%;
+
+      @include flex-center();
+      flex-direction: column;
+      padding: 0 3rem;
+      position: relative;
+
+      .btn-container {
+        padding: 1vw 2vw;
+        width: 100%;
+        // background: red;
+        @include flex-center(space-between);
+        .btn-left {
+          button {
+            @include flex-center(space-between);
+            gap: 1rem;
+            padding: 1rem 2rem;
+            border-radius: 1rem;
+            border: 1px solid rgb(75, 74, 74);
+          }
+        }
+        .btn-right {
+          button {
+            @include flex-center(space-between);
+            gap: 1rem;
+            padding: 1rem 2rem;
+            border-radius: 2rem;
+            border: 1px solid rgb(75, 74, 74);
+          }
+        }
+      }
+
+      .nav-links {
+        position: absolute;
+        width: 100%;
+        @include flex-center();
+
+        flex-direction: column;
+
+        .seperater {
+          width: 100%;
+          margin: 0.5rem 0;
+          height: 0.1rem;
+          background: #ccc;
+          display: none;
+        }
+        .links {
+          width: 80%;
+          // background: white;
+          padding: 1vw 2vw;
+          @include flex-center(center);
+          gap: 3rem;
+          font-size: 1.3rem;
+          overflow-x: scroll;
+          &::-webkit-scrollbar {
+            display: none;
+          }
+
+          h4 {
+            flex-shrink: 0;
+            &:hover {
+              color: #999;
+              cursor: pointer;
+            }
+          }
+        }
+      }
+    }
+
+    .card-container {
+      padding: 0 3rem;
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: auto;
+      justify-items: center;
+
+      flex-wrap: wrap;
+      gap: 3rem;
+      // background: skyblue;
+      .card {
+        @include flex-center(space-between);
+        flex-direction: column;
+        gap: 2rem;
+        // background: rgb(82, 75, 75);
+        .card-img {
+          width: 100%;
+          border-radius: 2rem;
+          overflow: hidden;
+          position: relative;
+          background: red;
+          @include flex-center();
+          img {
+            width: 100%;
+            background: #000;
+          }
+          .img-text {
+            width: 100%;
+            // background: rgba(110, 106, 106, 0.267);
+            position: absolute;
+            padding: 1rem;
+            bottom: 5%;
+            @include flex-center(space-evenly);
+            transition: all 0.6s ease-in-out;
+            opacity: 0;
+            h3 {
+              font-size: 1.8rem;
+              color: white;
+            }
+            .icon-container {
+              display: flex;
+              gap: 1rem;
+              .like {
+                padding: 1rem;
+                background: white;
+                border-radius: 50%;
+                i {
+                  font-size: 2rem;
+                }
+              }
+              .save {
+                padding: 1rem;
+                background: white;
+                border-radius: 50%;
+
+                i {
+                  font-size: 2rem;
+                }
+              }
+            }
+          }
+          &:hover .img-text {
+            opacity: 1;
+          }
+        }
+        .card-text {
+          width: 100%;
+          @include flex-center(space-between);
+          font-size: 1.5rem;
+          .left {
+            @include flex-center();
+            gap: 1rem;
+            .profile-pic {
+              width: 3rem;
+              height: 3rem;
+              overflow: hidden;
+              border-radius: 50%;
+
+              img {
+                width: 100%;
+                object-fit: cover;
+              }
+            }
+            .name {
+            }
+            .role {
+              padding: 0 0.3rem;
+              color: white;
+              background: gray;
+              font-weight: 700;
+              font-size: 1.3rem;
+              border-radius:1rem;
+              &:hover {
+                background: black;
+                cursor: pointer;
+              }
+            }
+          }
+          .right {
+            @include flex-center();
+            gap: 1rem;
+            font-size: 1.5rem;
+            .like,
+            .views {
+              @include flex-center();
+              gap: 0.5rem;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: 1300px) {
+    html{
+      font-size:8px;
+    }
+    .page2 {
+      .card-container {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      nav {
+        .nav-links {
+          @include flex-center(start);
+          position: relative;
+          .links {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+  @media (max-width: 850px) {
+       html{
+      font-size:20px;
+    }
+    .page2 {
+      .card-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      nav {
+        .nav-links {
+          .links {
+          }
+        }
+      }
+    }
+  }
+  @media (max-width: 400px) {
+       html{
+      font-size:4px;
+    }
+    .page2 {
+      .card-container {
+        grid-template-columns: 1fr;
+      }
+      nav {
+        .nav-links {
+          .links {
+          }
+        }
+      }
+    }
+  }
 }

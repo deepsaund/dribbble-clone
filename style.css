@@ -247,7 +247,7 @@ main .page1 .hero .rgt-hero .video-container video {
 }
 main .page1 .matched-now {
   margin: 0rem 3rem;
-  background: #F8F8FC;
+  background: #f8f8fc;
   font-size: 1.6rem;
   display: flex;
   align-items: center;
@@ -273,7 +273,7 @@ main .page1 .matched-now .bg .btn {
   padding: 1rem 2rem;
 }
 main .page1 .matched-now .bg .btn span i {
-  color: #EC5F95;
+  color: #ec5f95;
 }
 main .page1 .matched-now p {
   font-size: 1.3rem;
@@ -285,7 +285,7 @@ main .page2 {
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  gap: 2rem;
+  gap: 3rem;
 }
 main .page2 nav {
   width: 100%;
@@ -455,7 +455,7 @@ main .page2 .card-container .card .card-text .left .role {
   background: gray;
   font-weight: 700;
   font-size: 1.3rem;
-  border-radius: 1rem;
+  border-radius: 0.3rem;
 }
 main .page2 .card-container .card .card-text .left .role:hover {
   background: black;
@@ -474,6 +474,53 @@ main .page2 .card-container .card .card-text .right .views {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
+}
+main .page2 .btn-container button {
+  font-size: 1.4rem;
+  background: #000;
+  padding: 1.4rem 3rem;
+  border: none;
+  border-radius: 3rem;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main footer {
+  padding: 5rem 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  overflow: hidden;
+}
+main footer .logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main footer .logo img {
+  width: 10rem;
+}
+main footer .footer-nav .links {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  overflow: auto;
+  gap: 2rem;
+}
+main footer .footer-nav .links h4 {
+  flex-shrink: 0;
+  font-size: 1.5rem;
+}
+main footer .footer-nav .links::-webkit-scrollbar {
+  display: none;
+}
+main footer .social-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
 }
 @media (max-width: 1300px) {
   main html {
@@ -498,6 +545,9 @@ main .page2 .card-container .card .card-text .right .views {
   }
   main .page2 .card-container {
     grid-template-columns: repeat(2, 1fr);
+  }
+  main footer {
+    flex-direction: column;
   }
 }
 @media (max-width: 400px) {

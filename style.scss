@@ -8,6 +8,67 @@
     src: url(WFVisualSans-Regular.woff2);
 }
 
+@keyframes border-animation {
+    0% {
+      background: linear-gradient(0deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 50%, rgba(237, 83, 201, 1) 100%);
+      
+    }
+
+    10% {
+       background: linear-gradient(36deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 76%, rgba(237, 83, 201, 1) 100%);
+    }
+
+    20% {
+       background: linear-gradient(72deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 50%, rgba(237, 83, 201, 1) 100%);
+      
+    }
+
+    30% {
+       background: linear-gradient(108deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 50%, rgba(237, 83, 201, 1) 100%);
+       
+    }
+
+    40% {
+        
+        background: linear-gradient(144deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 50%, rgba(237, 83, 201, 1) 100%);
+
+    }
+
+     50% {
+        
+        background: linear-gradient(180deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 50%, rgba(237, 83, 201, 1) 100%);
+
+    }
+     60% {
+        
+        background: linear-gradient(216deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 50%, rgba(237, 83, 201, 1) 100%);
+
+    }
+     70% {
+        
+        background: linear-gradient(252deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 50%, rgba(237, 83, 201, 1) 100%);
+
+    }
+     80% {
+        
+        background: linear-gradient(288deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 50%, rgba(237, 83, 201, 1) 100%);
+
+    }
+     90% {
+        
+        background: linear-gradient(324deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 50%, rgba(237, 83, 201, 1) 100%);
+
+    }
+     100% {
+        
+        background: linear-gradient(361deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 50%, rgba(237, 83, 201, 1) 100%);
+
+    }
+
+ 
+
+}
+
 * {
     padding: 0;
     margin: 0;
@@ -38,7 +99,9 @@ main {
 
     .page1 {
         width: 100%;
-
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
         // background-color: #8989f8;
 
         nav {
@@ -73,18 +136,19 @@ main {
                         font-weight: 600;
                         display: flex;
                         font-size: 1.4rem;
-                        span{
+
+                        span {
                             display: flex;
                             align-items: center;
                             justify-content: center;
 
-                             i {
+                            i {
 
-                            font-size: 1.8rem;
+                                font-size: 1.8rem;
 
+                            }
                         }
-                        }
-                       
+
                     }
                 }
             }
@@ -266,10 +330,10 @@ main {
                     display: flex;
                     align-items: center;
                     justify-content: center;
-                 
+
 
                     video {
-                       
+
                         width: 40vw;
                     }
                 }
@@ -277,6 +341,48 @@ main {
             }
 
         }
+
+        .matched-now {
+            margin: 0rem 3rem;
+            background: #F8F8FC;
+            font-size: 1.6rem;
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            padding: 1.4rem;
+            border-radius: 1.5rem;
+
+
+            .bg {
+                color: #000;
+                border-radius: 3rem;
+                padding: .46rem;
+                background: linear-gradient(0deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 50%, rgba(237, 83, 201, 1) 100%);
+                animation: border-animation 1.7s infinite ease-in-out;
+                
+
+                .btn {
+                    background: rgb(255, 255, 255);
+                    display: flex;
+                    border-radius: 2rem;
+                    align-items: center;
+                    justify-content: center;
+                    gap: .6rem;
+                    padding: 1rem 2rem;
+
+                    span {
+                        i {
+                            color: #EC5F95;
+                        }
+                    }
+                }
+            }
+            p{
+                font-size: 1.3rem;
+                font-weight: 100;
+            }
+        }
+
     }
 
 }

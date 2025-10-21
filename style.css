@@ -109,6 +109,10 @@ main .page1 nav .nav-right {
   display: flex;
   align-items: center;
   padding: 0rem 0 1rem 0;
+  gap: 3rem;
+}
+main .page1 nav .nav-right .hamburger {
+  display: none;
 }
 main .page1 nav .nav-right .right-item {
   display: flex;
@@ -539,6 +543,80 @@ main footer .social-links {
     width: 100%;
   }
 }
+@media (max-width: 1024px) {
+  main html {
+    font-size: 8px;
+  }
+  main main {
+    padding: 0;
+  }
+  main .page1 nav .nav-left {
+    transition: all 0.8s linear;
+  }
+  main .page1 nav .nav-left .lft-item2 {
+    display: none;
+  }
+  main .page1 nav .nav-left .mobile-nav {
+    position: absolute;
+    top: 0;
+    right: 0%;
+    width: 50%;
+    height: 100%;
+    background: rgba(134, 51, 51, 0.5490196078);
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+    gap: 4rem;
+    padding: 10rem 2rem;
+    -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+    transition: all 0.8s linear;
+  }
+  main .page1 nav .nav-left .mobile-nav .nav-links {
+    text-align: end;
+    width: 70%;
+  }
+  main .page1 nav .nav-left .mobile-nav .nav-links a {
+    flex-shrink: 0;
+    color: #000000;
+    text-decoration: none;
+    font-weight: 600;
+    display: flex;
+    font-size: 1.4rem;
+  }
+  main .page1 nav .nav-left .mobile-nav .nav-links a span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  main .page1 nav .nav-left .mobile-nav .nav-links a span i {
+    font-size: 1.8rem;
+  }
+  main .page1 nav .nav-right .hamburger {
+    display: block;
+    font-size: 2rem;
+    z-index: 99;
+  }
+  main .page1 nav .nav-right .hamburger .close-icon {
+    display: none;
+  }
+  main .page1 nav .nav-right .hamburger .open-icon {
+    display: block;
+  }
+  main .page2 .card-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  main .page2 nav .nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    position: relative;
+  }
+  main .page2 nav .nav-links .links {
+    width: 100%;
+  }
+}
 @media (max-width: 850px) {
   main html {
     font-size: 20px;
@@ -550,9 +628,14 @@ main footer .social-links {
     flex-direction: column;
   }
 }
-@media (max-width: 400px) {
+@media (max-width: 450px) {
   main html {
     font-size: 4px;
+  }
+  main .page1 nav .nav-right .right-item a,
+  main .page1 nav .nav-right .right-item button {
+    flex-shrink: 0;
+    display: none;
   }
   main .page2 .card-container {
     grid-template-columns: 1fr;

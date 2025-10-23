@@ -121,7 +121,7 @@ html {
   font-size: 10px; // 1rem = 10px
 }
 
-@mixin flex-center($justify: center) {
+@mixin flex-center($justify: center, $align: center) {
   display: flex;
   align-items: center;
   justify-content: $justify;
@@ -161,7 +161,6 @@ main {
         .lft-item2 {
           @include flex-center(center);
           gap: 4rem;
-
           a {
             color: #000000;
             text-decoration: none;
@@ -186,7 +185,11 @@ main {
         display: flex;
         align-items: center;
         padding: 0rem 0 1rem 0;
+        gap: 3rem;
 
+        .hamburger {
+          display: none;
+        }
         // background: #8a78cd;
         .right-item {
           display: flex;
@@ -569,7 +572,7 @@ main {
               background: gray;
               font-weight: 700;
               font-size: 1.3rem;
-              border-radius: .3rem;
+              border-radius: 0.3rem;
               &:hover {
                 background: black;
                 cursor: pointer;
@@ -601,38 +604,36 @@ main {
       }
     }
   }
-  footer{
-    padding:5rem 3rem;
+  footer {
+    padding: 5rem 3rem;
     @include flex-center();
-    gap:3rem;
+    gap: 3rem;
     overflow: hidden;
-    .logo{
+    .logo {
       @include flex-center();
-       img {
-            width: 10rem;
-          }
+      img {
+        width: 10rem;
+      }
     }
-    .footer-nav{
-      .links{
+    .footer-nav {
+      .links {
         @include flex-center(start);
         overflow: auto;
-        gap:2rem;
-        h4{
+        gap: 2rem;
+        h4 {
           flex-shrink: 0;
-          font-size:1.5rem;
+          font-size: 1.5rem;
         }
-        &::-webkit-scrollbar{
-          display:none;
+        &::-webkit-scrollbar {
+          display: none;
         }
       }
     }
-    .social-links{
+    .social-links {
       @include flex-center();
-      font-size:2rem;
-
+      font-size: 2rem;
     }
   }
-
 
   @media (max-width: 1300px) {
     html {
@@ -653,9 +654,101 @@ main {
       }
     }
   }
+  @media (max-width: 1024px) {
+    html {
+      font-size: 8px;
+    }
+    main {
+      padding: 0;
+    }
+    .page1 {
+      nav {
+        .nav-left {
+          transition: all 0.8s linear;
+
+          .lft-item2 {
+            display: none;
+          }
+          .mobile-nav {
+            // display: none;
+            position: absolute;
+            top: 0;
+            right: 0%;
+            width: 50%;
+            height: 100%;
+            background: #8633338c;
+            @include flex-center(start, start);
+            flex-direction: column;
+            gap: 4rem;
+            padding: 10rem 2rem;
+            backdrop-filter: blur(10px);
+            transition: all 0.8s linear;
+
+            .nav-links {
+              text-align: end;
+              width: 70%;
+
+              a {
+                flex-shrink: 0;
+                color: #000000;
+                text-decoration: none;
+                font-weight: 600;
+                display: flex;
+                font-size: 1.4rem;
+
+                span {
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+
+                  i {
+                    font-size: 1.8rem;
+                  }
+                }
+              }
+            }
+          }
+        }
+        .nav-right {
+          .right-item {
+          }
+
+          .hamburger {
+            display: block;
+            font-size: 2rem;
+            z-index: 99;
+            .close-icon {
+              display: none;
+            }
+            .open-icon {
+              display: block;
+
+            }
+          }
+        }
+      }
+    }
+    .page2 {
+      .card-container {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      nav {
+        .nav-links {
+          @include flex-center(start);
+          position: relative;
+          .links {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
   @media (max-width: 850px) {
     html {
       font-size: 20px;
+    }
+
+    .page1 {
     }
     .page2 {
       .card-container {
@@ -668,13 +761,26 @@ main {
         }
       }
     }
-    footer{
+    footer {
       flex-direction: column;
     }
   }
-  @media (max-width: 400px) {
+  @media (max-width: 450px) {
     html {
       font-size: 4px;
+    }
+    .page1 {
+      nav {
+        .nav-right {
+          .right-item {
+            a,
+            button {
+              flex-shrink: 0;
+              display: none;
+            }
+          }
+        }
+      }
     }
     .page2 {
       .card-container {

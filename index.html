@@ -9,20 +9,28 @@
     <!-- custom css -->
     <link rel="stylesheet" href="style.css">
     <title>Dribbble</title>
-</head>
+</head>Dribble-Logo
+Explore
+
 
 <body>
     <main>
         <section class="page1">
             <nav>
                 <div class="nav-left">
+                    <div class="hamburger" onclick="navToggle()">
+                        <div class="icon-container menu">
+                            <i class="open-icon ri-menu-line"></i>
+                        </div>
+                    </div>
                     <!----------------------logo----------------------  -->
                     <div class="lft-item1">
                         <img src="images/logo.svg" alt="Dribble-Logo">
                     </div>
                     <!-- -----------------nav links-------------------- -->
                     <div class="lft-item2" onclick="navToggle()">
-                        <a class="nav-links" href="">Explore
+                        <div class="links-wrapper">
+                            <a class="nav-links" href="">Explore
                             <span>
                                 <i class="ri-arrow-down-s-line"></i>
                             </span>
@@ -41,6 +49,7 @@
 
                         </a>
                         <a class="nav-links" href="">Blog</a>
+                        </div>
                     </div>
                 </div>
                 <div class="nav-right">
@@ -48,11 +57,7 @@
                         <a href="">Sign up</a>
                         <button>Login</button>
                     </div>
-                    <div class="hamburger" onclick="navToggle()">
-                        <div class="icon-container menu">
-                            <i class="open-icon ri-menu-line"></i>
-                        </div>
-                    </div>
+                    
                 </div>
                 </div>
             </nav>

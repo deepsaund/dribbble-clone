@@ -76,15 +76,19 @@ main .page1 nav {
   justify-content: space-between;
 }
 main .page1 nav .nav-left {
+  background: #3333cc;
   display: flex;
   align-items: center;
   justify-content: start;
   gap: 5rem;
 }
+main .page1 nav .nav-left .hamburger {
+  display: none;
+}
 main .page1 nav .nav-left .lft-item1 img {
   width: 10rem;
 }
-main .page1 nav .nav-left .lft-item2 {
+main .page1 nav .nav-left .lft-item2 .links-wrapper {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -110,9 +114,6 @@ main .page1 nav .nav-right {
   align-items: center;
   padding: 0rem 0 1rem 0;
   gap: 3rem;
-}
-main .page1 nav .nav-right .hamburger {
-  display: none;
 }
 main .page1 nav .nav-right .right-item {
   display: flex;
@@ -526,58 +527,76 @@ main footer .social-links {
   justify-content: center;
   font-size: 2rem;
 }
+
 @media (max-width: 1300px) {
-  main html {
-    font-size: 8px;
+  html {
+    font-size: 12px;
   }
-  main .page2 .card-container {
+  .page2 .card-container {
     grid-template-columns: repeat(3, 1fr);
   }
-  main .page2 nav .nav-links {
+  .page2 nav .nav-links {
     display: flex;
     align-items: center;
     justify-content: start;
     position: relative;
   }
-  main .page2 nav .nav-links .links {
+  .page2 nav .nav-links .links {
     width: 100%;
   }
 }
 @media (max-width: 1024px) {
-  main html {
-    font-size: 8px;
+  html {
+    font-size: 10px;
   }
-  main main {
+  main {
     padding: 0;
   }
+  main .page1 nav {
+    padding-left: 1rem;
+  }
   main .page1 nav .nav-left {
-    transition: all 0.8s linear;
+    gap: 2rem;
+  }
+  main .page1 nav .nav-left .hamburger {
+    display: block;
+    font-size: 2rem;
+    z-index: 99;
+  }
+  main .page1 nav .nav-left .hamburger .close-icon {
+    display: none;
+  }
+  main .page1 nav .nav-left .hamburger .open-icon {
+    display: block;
   }
   main .page1 nav .nav-left .lft-item2 {
     display: none;
   }
   main .page1 nav .nav-left .mobile-nav {
-    position: absolute;
-    top: 0;
-    right: 0%;
-    width: 50%;
-    height: 100%;
-    background: rgba(134, 51, 51, 0.5490196078);
     display: flex;
-    align-items: center;
-    justify-content: start;
-    flex-direction: column;
-    gap: 4rem;
-    padding: 10rem 2rem;
-    -webkit-backdrop-filter: blur(10px);
-            backdrop-filter: blur(10px);
+    position: absolute;
+    top: 10%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    background: #ff1d1d;
     transition: all 0.8s linear;
   }
-  main .page1 nav .nav-left .mobile-nav .nav-links {
-    text-align: end;
-    width: 70%;
+  main .page1 nav .nav-left .mobile-nav .links-wrapper {
+    background: #96f4cb;
+    height: 40%;
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    position: relative;
   }
-  main .page1 nav .nav-left .mobile-nav .nav-links a {
+  main .page1 nav .nav-left .mobile-nav .links-wrapper .nav-links {
+    margin-left: 3rem;
+    width: 70%;
+    background: #d8b8b8;
+  }
+  main .page1 nav .nav-left .mobile-nav .links-wrapper .nav-links a {
     flex-shrink: 0;
     color: #000000;
     text-decoration: none;
@@ -585,24 +604,13 @@ main footer .social-links {
     display: flex;
     font-size: 1.4rem;
   }
-  main .page1 nav .nav-left .mobile-nav .nav-links a span {
+  main .page1 nav .nav-left .mobile-nav .links-wrapper .nav-links a span {
     display: flex;
     align-items: center;
     justify-content: center;
   }
-  main .page1 nav .nav-left .mobile-nav .nav-links a span i {
+  main .page1 nav .nav-left .mobile-nav .links-wrapper .nav-links a span i {
     font-size: 1.8rem;
-  }
-  main .page1 nav .nav-right .hamburger {
-    display: block;
-    font-size: 2rem;
-    z-index: 99;
-  }
-  main .page1 nav .nav-right .hamburger .close-icon {
-    display: none;
-  }
-  main .page1 nav .nav-right .hamburger .open-icon {
-    display: block;
   }
   main .page2 .card-container {
     grid-template-columns: repeat(3, 1fr);
@@ -618,26 +626,26 @@ main footer .social-links {
   }
 }
 @media (max-width: 850px) {
-  main html {
-    font-size: 20px;
+  html {
+    font-size: 8px;
   }
-  main .page2 .card-container {
+  .page2 .card-container {
     grid-template-columns: repeat(2, 1fr);
   }
-  main footer {
+  footer {
     flex-direction: column;
   }
 }
 @media (max-width: 450px) {
-  main html {
-    font-size: 4px;
+  html {
+    font-size: 6px;
   }
-  main .page1 nav .nav-right .right-item a,
-  main .page1 nav .nav-right .right-item button {
+  .page1 nav .nav-right .right-item a,
+  .page1 nav .nav-right .right-item button {
     flex-shrink: 0;
     display: none;
   }
-  main .page2 .card-container {
+  .page2 .card-container {
     grid-template-columns: 1fr;
   }
 }/*# sourceMappingURL=style.css.map */

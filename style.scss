@@ -565,7 +565,7 @@ main {
                 object-fit: cover;
               }
             }
-           
+
             .role {
               padding: 0 0.3rem;
               color: white;
@@ -634,162 +634,167 @@ main {
       font-size: 2rem;
     }
   }
+}
 
-  @media (max-width: 1300px) {
-    html {
-      font-size: 8px;
+@media (max-width: 1300px) {
+  html {
+    font-size: 8px;
+  }
+  .page2 {
+    .card-container {
+      grid-template-columns: repeat(3, 1fr);
     }
-    .page2 {
-      .card-container {
-        grid-template-columns: repeat(3, 1fr);
-      }
-      nav {
-        .nav-links {
-          @include flex-center(start);
-          position: relative;
-          .links {
-            width: 100%;
-          }
+    nav {
+      .nav-links {
+        @include flex-center(start);
+        position: relative;
+        .links {
+          width: 100%;
         }
       }
     }
   }
-  @media (max-width: 1024px) {
-    html {
-      font-size: 8px;
-    }
-    main {
-      padding: 0;
-    }
-    .page1 {
-      nav {
-        .nav-left {
+}
+@media (max-width: 1024px) {
+  html {
+    font-size: 8px;
+  }
+  main {
+    padding: 0;
+  }
+  .page1 {
+    nav {
+      .nav-left {
+        .lft-item2 {
+          display: none;
+        }
+        .mobile-nav {
+          // display: none;
+          position: absolute;
+          top: 0;
+          right: 0%;
+          width: 50%;
+          height: 100%;
+          background: #8633338c;
+          @include flex-center(start, start);
+          flex-direction: column;
+          gap: 4rem;
+          padding: 10rem 2rem;
+          backdrop-filter: blur(10px);
           transition: all 0.8s linear;
 
-          .lft-item2 {
-            display: none;
-          }
-          .mobile-nav {
-            // display: none;
-            position: absolute;
-            top: 0;
-            right: 0%;
-            width: 50%;
-            height: 100%;
-            background: #8633338c;
-            @include flex-center(start, start);
-            flex-direction: column;
-            gap: 4rem;
-            padding: 10rem 2rem;
-            backdrop-filter: blur(10px);
-            transition: all 0.8s linear;
+          .nav-links {
+            text-align: end;
+            width: 70%;
 
-            .nav-links {
-              text-align: end;
-              width: 70%;
+            a {
+              flex-shrink: 0;
+              color: #000000;
+              text-decoration: none;
+              font-weight: 600;
+              display: flex;
+              font-size: 1.4rem;
 
-              a {
-                flex-shrink: 0;
-                color: #000000;
-                text-decoration: none;
-                font-weight: 600;
+              span {
                 display: flex;
-                font-size: 1.4rem;
+                align-items: center;
+                justify-content: center;
 
-                span {
-                  display: flex;
-                  align-items: center;
-                  justify-content: center;
-
-                  i {
-                    font-size: 1.8rem;
-                  }
+                i {
+                  font-size: 1.8rem;
                 }
               }
             }
           }
         }
-        .nav-right {
-          .right-item {
-          }
+        .hamburger {
+          display: block;
+          font-size: 2rem;
+          z-index: 99;
 
-          .hamburger {
-            display: block;
-            font-size: 2rem;
-            z-index: 99;
-            .close-icon {
-              display: none;
-            }
-            .open-icon {
-              display: block;
-
-            }
-          }
-        }
-      }
-    }
-    .page2 {
-      .card-container {
-        grid-template-columns: repeat(3, 1fr);
-      }
-      nav {
-        .nav-links {
-          @include flex-center(start);
-          position: relative;
-          .links {
+          .open{
             width: 100%;
-          }
-        }
-      }
-    }
-  }
-  @media (max-width: 850px) {
-    html {
-      font-size: 20px;
-    }
+            height:100%;
+            display: flex;
+            flex-direction: column;
+            background: red;
 
-    .page1 {
-    }
-    .page2 {
-      .card-container {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      nav {
-        .nav-links {
-          .links {
-          }
-        }
-      }
-    }
-    footer {
-      flex-direction: column;
-    }
-  }
-  @media (max-width: 450px) {
-    html {
-      font-size: 4px;
-    }
-    .page1 {
-      nav {
-        .nav-right {
-          .right-item {
-            a,
-            button {
-              flex-shrink: 0;
-              display: none;
+            .line{
+              width:100%;
+              height:10%;
+              background: #000;
             }
           }
+
+        }
+        .nav-right {
+          .right-item {
+          }
         }
       }
     }
-    .page2 {
-      .card-container {
-        grid-template-columns: 1fr;
+  }
+  .page2 {
+    .card-container {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    nav {
+      .nav-links {
+        @include flex-center(start);
+        position: relative;
+        .links {
+          width: 100%;
+        }
       }
-      nav {
-        .nav-links {
-          .links {
+    }
+  }
+}
+@media (max-width: 850px) {
+  html {
+    font-size: 20px;
+  }
+
+  .page1 {
+  }
+  .page2 {
+    .card-container {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    nav {
+      .nav-links {
+        .links {
+        }
+      }
+    }
+  }
+  footer {
+    flex-direction: column;
+  }
+}
+@media (max-width: 450px) {
+  html {
+    font-size: 4px;
+  }
+  .page1 {
+    nav {
+      .nav-right {
+        .right-item {
+          a,
+          button {
+            flex-shrink: 0;
+            display: none;
           }
+        }
+      }
+    }
+  }
+  .page2 {
+    .card-container {
+      grid-template-columns: 1fr;
+    }
+    nav {
+      .nav-links {
+        .links {
         }
       }
     }

@@ -61,12 +61,19 @@ html {
 main {
   width: 100%;
   padding: 0 2rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 2rem;
 }
 main .page1 {
   width: 100%;
   display: flex;
   flex-direction: column;
   gap: 2rem;
+  position: relative;
 }
 main .page1 nav {
   width: 100%;
@@ -74,35 +81,41 @@ main .page1 nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  z-index: 99;
+  top: 0;
 }
 main .page1 nav .nav-left {
   display: flex;
   align-items: center;
   justify-content: start;
   gap: 5rem;
+  padding: 0 1rem;
+}
+main .page1 nav .nav-left #hamburger {
+  display: none;
 }
 main .page1 nav .nav-left .lft-item1 img {
-  width: 10rem;
+  width: 15rem;
 }
-main .page1 nav .nav-left .lft-item2 {
+main .page1 nav .nav-left .lft-item2 .links-wrapper {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 4rem;
 }
-main .page1 nav .nav-left .lft-item2 a {
+main .page1 nav .nav-left .lft-item2 .links-wrapper a {
   color: #000000;
   text-decoration: none;
   font-weight: 600;
   display: flex;
   font-size: 1.4rem;
 }
-main .page1 nav .nav-left .lft-item2 a span {
+main .page1 nav .nav-left .lft-item2 .links-wrapper a span {
   display: flex;
   align-items: center;
   justify-content: center;
 }
-main .page1 nav .nav-left .lft-item2 a span i {
+main .page1 nav .nav-left .lft-item2 .links-wrapper a span i {
   font-size: 1.8rem;
 }
 main .page1 nav .nav-right {
@@ -110,9 +123,6 @@ main .page1 nav .nav-right {
   align-items: center;
   padding: 0rem 0 1rem 0;
   gap: 3rem;
-}
-main .page1 nav .nav-right .hamburger {
-  display: none;
 }
 main .page1 nav .nav-right .right-item {
   display: flex;
@@ -142,21 +152,31 @@ main .page1 .hero {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-grow: 1;
 }
 main .page1 .hero .lft-hero {
-  width: 50%;
   display: flex;
   flex-direction: column;
   gap: 4rem;
   padding: 0 3rem;
 }
+main .page1 .hero .lft-hero .tagline {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  flex-grow: 1;
+  flex-direction: column;
+  gap: 1rem;
+}
 main .page1 .hero .lft-hero .tagline h1 {
+  width: 100%;
   font-family: "mona-sans";
   font-size: 5.3rem;
   line-height: 7rem;
+  flex-shrink: 0;
 }
 main .page1 .hero .lft-hero .tagline p {
-  font-size: 1.6rem;
+  font-size: 1.8rem;
   line-height: 1.7rem;
 }
 main .page1 .hero .lft-hero .input-container {
@@ -236,15 +256,15 @@ main .page1 .hero .lft-hero .input-container .filters .links a {
 }
 main .page1 .hero .rgt-hero {
   padding: 0 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: end;
 }
 main .page1 .hero .rgt-hero .video-container {
   width: -moz-fit-content;
   width: fit-content;
   overflow: hidden;
   border-radius: 1rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 main .page1 .hero .rgt-hero .video-container video {
   width: 40vw;
@@ -315,6 +335,8 @@ main .page2 nav .btn-container .btn-left button {
   padding: 1rem 2rem;
   border-radius: 1rem;
   border: 1px solid rgb(75, 74, 74);
+  background: #fff;
+  color: #000;
 }
 main .page2 nav .btn-container .btn-right button {
   display: flex;
@@ -324,6 +346,8 @@ main .page2 nav .btn-container .btn-right button {
   padding: 1rem 2rem;
   border-radius: 2rem;
   border: 1px solid rgb(75, 74, 74);
+  background: #fff;
+  color: #000;
 }
 main .page2 nav .nav-links {
   position: absolute;
@@ -336,8 +360,8 @@ main .page2 nav .nav-links {
 main .page2 nav .nav-links .seperater {
   width: 100%;
   margin: 0.5rem 0;
-  height: 0.1rem;
-  background: #ccc;
+  height: 0.2rem;
+  background: #575555;
   display: none;
 }
 main .page2 nav .nav-links .links {
@@ -529,119 +553,197 @@ main footer .social-links {
 
 @media (max-width: 1300px) {
   html {
-    font-size: 8px;
+    font-size: 10px;
   }
-  .page2 .card-container {
+  html main .page1 .hero .rgt-hero {
+    display: none;
+  }
+  html main .page1 .page2 .card-container {
     grid-template-columns: repeat(3, 1fr);
   }
-  .page2 nav .nav-links {
-    display: flex;
-    align-items: center;
-    justify-content: start;
-    position: relative;
-  }
-  .page2 nav .nav-links .links {
-    width: 100%;
+  html main .page1 .page2 nav .nav-links .seperater {
+    display: block;
   }
 }
 @media (max-width: 1024px) {
   html {
     font-size: 8px;
   }
-  main {
+  html main {
     padding: 0;
   }
-  .page1 nav .nav-left .lft-item2 {
+  html main .page1 nav .nav-left .lft-item2 {
     display: none;
   }
-  .page1 nav .nav-left .mobile-nav {
+  html main .page1 nav .nav-left .mobile-nav {
     position: absolute;
-    top: 0;
-    right: 0%;
-    width: 50%;
-    height: 100%;
-    background: rgba(134, 51, 51, 0.5490196078);
+    top: 17%;
+    left: 0%;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.3490196078);
+    -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+    transition: all 0.8s cubic-bezier(0.19, 1, 0.22, 1);
     display: flex;
-    align-items: center;
+    align-items: start;
+    justify-content: start;
+    overflow: hidden;
+  }
+  html main .page1 nav .nav-left .mobile-nav .links-wrapper {
+    position: relative;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    display: flex;
+    align-items: start;
     justify-content: start;
     flex-direction: column;
     gap: 4rem;
-    padding: 10rem 2rem;
-    -webkit-backdrop-filter: blur(10px);
-            backdrop-filter: blur(10px);
-    transition: all 0.8s linear;
+    padding: 3rem 4rem;
+    background: white;
+    border-top: 1px solid rgba(129, 126, 126, 0.301);
+    transition: all 0.8s cubic-bezier(0.19, 1, 0.22, 1);
   }
-  .page1 nav .nav-left .mobile-nav .nav-links {
-    text-align: end;
-    width: 70%;
-  }
-  .page1 nav .nav-left .mobile-nav .nav-links a {
+  html main .page1 nav .nav-left .mobile-nav .links-wrapper a {
     flex-shrink: 0;
     color: #000000;
-    text-decoration: none;
+    font-size: 2.3rem;
     font-weight: 600;
-    display: flex;
-    font-size: 1.4rem;
   }
-  .page1 nav .nav-left .mobile-nav .nav-links a span {
+  html main .page1 nav .nav-left .mobile-nav .links-wrapper a span {
     display: flex;
     align-items: center;
     justify-content: center;
   }
-  .page1 nav .nav-left .mobile-nav .nav-links a span i {
+  html main .page1 nav .nav-left .mobile-nav .links-wrapper a span i {
     font-size: 1.8rem;
   }
-  .page1 nav .nav-left .hamburger {
+  html main .page1 nav .nav-left #hamburger {
     display: block;
     font-size: 2rem;
     z-index: 99;
+    width: 5rem;
+    height: 5rem;
   }
-  .page1 nav .nav-left .hamburger .open {
+  html main .page1 nav .nav-left #hamburger .menu {
     width: 100%;
     height: 100%;
     display: flex;
+    align-items: flex-start;
+    justify-content: space-evenly;
     flex-direction: column;
-    background: red;
+    transition: all 0.3s cubic-bezier(0.19, 1, 0.22, 1);
   }
-  .page1 nav .nav-left .hamburger .open .line {
+  html main .page1 nav .nav-left #hamburger .menu .line {
     width: 100%;
-    height: 10%;
     background: #000;
+    border-radius: 10px;
+    display: flex;
+    justify-content: start;
+    transition: all 0.5s;
   }
-  .page2 .card-container {
+  html main .page1 nav .nav-left #hamburger .menu .line:nth-child(1) {
+    height: 4px;
+    width: 100%;
+  }
+  html main .page1 nav .nav-left #hamburger .menu .line:nth-child(2) {
+    width: 70%;
+    height: 4px;
+  }
+  html main .page1 nav .nav-left #hamburger .menu .line:nth-child(3) {
+    width: 40%;
+    height: 4px;
+  }
+  html main .page1 nav .nav-left #hamburger .close {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-evenly;
+    flex-direction: column;
+    padding: 0.5rem;
+    position: relative;
+    transition: all 0.3s cubic-bezier(0.19, 1, 0.22, 1);
+  }
+  html main .page1 nav .nav-left #hamburger .close .line {
+    background: #000;
+    border-radius: 10px;
+    transition: all 0.3s;
+  }
+  html main .page1 nav .nav-left #hamburger .close .line:nth-child(1) {
+    width: 100%;
+    height: 4px;
+    transform-origin: left;
+    transform: rotate(35deg);
+  }
+  html main .page1 nav .nav-left #hamburger .close .line:nth-child(2) {
+    width: 100%;
+    height: 4px;
+    transform: translate(0);
+    background: transparent;
+  }
+  html main .page1 nav .nav-left #hamburger .close .line:nth-child(3) {
+    width: 100%;
+    height: 4px;
+    transform-origin: left;
+    transform: rotate(-35deg);
+  }
+  html main .page1 .hero .rgt-hero {
+    display: none;
+  }
+  html main .page2 .card-container {
     grid-template-columns: repeat(3, 1fr);
   }
-  .page2 nav .nav-links {
+  html main .page2 nav .nav-links {
     display: flex;
     align-items: center;
     justify-content: start;
     position: relative;
   }
-  .page2 nav .nav-links .links {
+  html main .page2 nav .nav-links .links {
     width: 100%;
   }
 }
-@media (max-width: 850px) {
+@media (max-width: 750px) {
   html {
-    font-size: 20px;
+    font-size: 8px;
   }
-  .page2 .card-container {
+  html .page1 .hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  html .page1 .hero .lft-hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  html .page1 .hero .lft-hero .tagline {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  html .page1 .hero .lft-hero .input-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  html .page2 .card-container {
     grid-template-columns: repeat(2, 1fr);
   }
-  footer {
+  html footer {
     flex-direction: column;
   }
 }
 @media (max-width: 450px) {
-  html {
-    font-size: 4px;
-  }
-  .page1 nav .nav-right .right-item a,
-  .page1 nav .nav-right .right-item button {
+  html .page1 nav .nav-right .right-item a,
+  html .page1 nav .nav-right .right-item button {
     flex-shrink: 0;
-    display: none;
   }
-  .page2 .card-container {
+  html .page2 .card-container {
     grid-template-columns: 1fr;
   }
 }/*# sourceMappingURL=style.css.map */
